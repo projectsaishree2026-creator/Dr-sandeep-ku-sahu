@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   keywords: ["Endocrinologist in Cuttack", "Diabetes specialist Cuttack", "Thyroid doctor Cuttack", "Hormone specialist Odisha", "PCOS treatment Cuttack", "Dr Sadeep Sahu"],
   authors: [{ name: "Dr. Sandeep Kumar Sahu" }],
   creator: "SAI SHREE POLYCLINIC",
-  metadataBase: new URL("https://drsadeepsahu.com"),
+  metadataBase: new URL("https://drsandeepkumarsahu.com"),
   openGraph: {
     type: "website",
     locale: "en_IN",
@@ -24,9 +24,7 @@ export const metadata: Metadata = {
   },
   icons: {
     icon: [
-      { url: "/favicon.ico" },
-      { url: "/favicon-32x32.png", sizes: "32x32", type: "image/png" },
-      { url: "/favicon-16x16.png", sizes: "16x16", type: "image/png" },
+      { url: "/logo.svg", type: "image/svg+xml" },
     ],
   },
 };

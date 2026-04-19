@@ -28,7 +28,7 @@ export const doctor = {
   clinicName: "SAI SHREE POLYCLINIC",
   address: "Near Shreema Hospital, Ring Road, Mangalabag, Cuttack – 753001",
   phone: "+91 7008512773",
-  email: "drsadeepsahu@saishreehealthcare.com",
+  email: "drsandeepsahu@saishreehealthcare.com",
   hours: "Mon – Sat: 10:00 AM – 2:00 PM & 5:00 PM – 8:00 PM",
   stats: [
     { label: "Years Experience", value: "10+", icon: "award" },
