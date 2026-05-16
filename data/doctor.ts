@@ -26,7 +26,7 @@ export const doctor = {
     "Bone & Calcium Disorders",
   ],
   clinicName: "SAI SHREE POLYCLINIC",
-  address: "Near Shreema Hospital, Ring Road, Mangalabag, Cuttack – 753001",
+  address: "Kathagola Rd, near shreema Hospital, Mangalabag, Cuttack, Odisha 753001, Sai Shree Poly Clinic",
   phone: "+91 7008512773",
   email: "drsandeepsahu@saishreehealthcare.com",
   hours: "Mon – Sat: 10:00 AM – 2:00 PM & 5:00 PM – 8:00 PM",

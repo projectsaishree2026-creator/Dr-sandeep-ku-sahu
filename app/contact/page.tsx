@@ -308,7 +308,7 @@ Details: ${form.message || "None"}`;
               <div className="map-wrapper rounded-2xl overflow-hidden shadow-xl border border-slate-100 relative">
                 <iframe
                   title="Sai shree polyclinic Location Map"
-                  src="https://maps.google.com/maps?q=Sai%20shree%20polyclinic%20Cuttack%20At-%20Kathagola%2C%20Ring%20Rd%2C%20near%20Shree%20Maa%2C%20Cuttack%2C%20Odisha%20753110&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                  src="https://maps.google.com/maps?q=Kathagola%20Rd%2C%20near%20shreema%20Hospital%2C%20Mangalabag%2C%20Cuttack%2C%20Odisha%20753001%2C%20Sai%20Shree%20Poly%20Clinic&t=&z=16&ie=UTF8&iwloc=&output=embed"
                   width="100%" 
                   height="300" 
                   style={{ border: 0 }} 

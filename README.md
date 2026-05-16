@@ -235,8 +235,7 @@ npx vercel
 ## 📞 Clinic Contact
 
 **SAI SHREE POLYCLINIC**  
-Near Shreema Hospital, Ring Road  
-Mangalabag, Cuttack – 753001  
+Kathagola Rd, near shreema Hospital, Mangalabag, Cuttack, Odisha 753001, Sai Shree Poly Clinic  
 📞 +91 7008512773
 
 ---
