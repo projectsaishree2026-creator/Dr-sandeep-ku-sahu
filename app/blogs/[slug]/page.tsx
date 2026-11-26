@@ -5,6 +5,8 @@ import Image from "next/image";
 import { ChevronLeft, Calendar, Clock, BookOpen, ArrowRight, User } from "lucide-react";
 import { blogs } from "@/data/index";
 import { doctor } from "@/data/doctor";
+import JsonLd from "@/components/seo/JsonLd";
+import { articleSchema, breadcrumbSchema } from "@/lib/seo";
 
 export async function generateStaticParams() {
   return blogs.map((b) => ({ slug: b.slug }));
@@ -19,6 +21,15 @@ export async function generateMetadata(props: { params: Params }): Promise<Metad
   return {
     title: blog.title,
     description: blog.excerpt,
+    alternates: { canonical: `/blogs/${blog.slug}` },
+    openGraph: {
+      type: "article",
+      title: blog.title,
+      description: blog.excerpt,
+      publishedTime: blog.date,
+      authors: [doctor.name],
+      ...(blog.image && { images: [{ url: blog.image, alt: blog.title }] }),
+    },
   };
 }
 
@@ -32,17 +43,33 @@ const categoryColors: Record<string, string> = {
 
 export default async function BlogDetailPage(props: { params: Params }) {
   const params = await props.params;
-  console.log("SLUG:", params.slug);
-  
+
   const blog = blogs.find((b) => b.slug === params.slug);
   if (!blog) notFound();
 
   const related = blogs.filter((b) => b.slug !== params.slug && b.category === blog.category).slice(0, 3);
   const fallbackRelated = blogs.filter((b) => b.slug !== params.slug).slice(0, 3);
   const relatedPosts = related.length >= 2 ? related : fallbackRelated;
+  const path = `/blogs/${blog.slug}`;
 
   return (
     <>
+      <JsonLd
+        data={articleSchema({
+          path,
+          title: blog.title,
+          description: blog.excerpt,
+          image: blog.image,
+          datePublished: blog.date,
+        })}
+      />
+      <JsonLd
+        data={breadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "Blog", path: "/blogs" },
+          { name: blog.title, path },
+        ])}
+      />
       {/* Hero */}
       <section className="page-hero">
         <div className="absolute inset-0 hero-bg" />

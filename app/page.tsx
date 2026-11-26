@@ -11,6 +11,7 @@ import CTASection from "@/components/sections/CTASection";
 export const metadata: Metadata = {
   title: "Best Endocrinologist in Cuttack | Dr. Sandeep Kumar Sahu",
   description: "Dr. Sandeep Kumar Sahu – DM Endocrinology specialist in Cuttack. Expert treatment for Diabetes, Thyroid, PCOS, Obesity & Hormonal disorders. Book now.",
+  alternates: { canonical: "/" },
 };
 
 export default function HomePage() {

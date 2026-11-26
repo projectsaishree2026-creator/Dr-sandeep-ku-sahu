@@ -58,8 +58,8 @@ export default function TestimonialsSection() {
               ))}
             </div>
             <div className="text-left">
-              <p className="text-2xl font-bold text-slate-900">4.9 / 5.0</p>
-              <p className="text-sm text-slate-500">Based on 200+ patient reviews</p>
+              <p className="text-2xl font-bold text-slate-900">Highly rated by patients</p>
+              <p className="text-sm text-slate-500">Trusted by families across Odisha</p>
             </div>
           </div>
         </div>

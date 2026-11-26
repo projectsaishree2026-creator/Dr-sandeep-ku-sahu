@@ -9,9 +9,10 @@ import { doctor } from "@/data/doctor";
 import CTASection from "@/components/sections/CTASection";
 
 export const metadata: Metadata = {
-  title: "About Dr. Sandeep Kumar Sahu – DM Endocrinologist, Cuttack",
+  title: { absolute: "About Dr. Sandeep Kumar Sahu – DM Endocrinologist, Cuttack" },
   description:
     "Learn about Dr. Sandeep Kumar Sahu's qualifications (MBBS, MD, DM Endocrinology), expertise, and philosophy of patient care at SAI SHREE POLYCLINIC, Cuttack.",
+  alternates: { canonical: "/about" },
 };
 
 export default function AboutPage() {

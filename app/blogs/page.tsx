@@ -4,9 +4,10 @@ import { BookOpen, Calendar, Clock, ArrowRight, Tag } from "lucide-react";
 import { blogs } from "@/data/index";
 
 export const metadata: Metadata = {
-  title: "Health Blog | Endocrinology & Diabetes Education | Dr. Sandeep Kumar Sahu",
+  title: { absolute: "Health Blog: Diabetes, Thyroid & PCOS Guides | Dr. Sandeep Kumar Sahu" },
   description:
     "Expert articles on diabetes, thyroid health, PCOS, obesity and hormonal disorders by Dr. Sandeep Kumar Sahu — Endocrinologist in Cuttack.",
+  alternates: { canonical: "/blogs" },
 };
 
 const categories = ["All", "Diabetes", "Thyroid", "PCOS", "Obesity", "General"];

@@ -27,13 +27,26 @@ export const doctor = {
   ],
   clinicName: "SAI SHREE POLYCLINIC",
   address: "Kathagola Rd, near shreema Hospital, Mangalabag, Cuttack, Odisha 753001, Sai Shree Poly Clinic",
+  // Structured copy of `address` for schema.org markup — keep the two in sync.
+  addressParts: {
+    street: "Kathagola Rd, near Shreema Hospital, Mangalabag",
+    locality: "Cuttack",
+    region: "Odisha",
+    postalCode: "753001",
+    country: "IN",
+  },
+  // Machine-readable copy of `hours` (Mon–Sat) for schema.org markup.
+  openingHours: [
+    { opens: "10:00", closes: "14:00" },
+    { opens: "17:00", closes: "20:00" },
+  ],
   phone: "+91 7008512773",
   email: "drsandeepsahu@saishreehealthcare.com",
   hours: "Mon – Sat: 10:00 AM – 2:00 PM & 5:00 PM – 8:00 PM",
   stats: [
     { label: "Years Experience", value: "10+", icon: "award" },
     { label: "Patients Treated", value: "5000+", icon: "users" },
-    { label: "Success Rate", value: "98%", icon: "trending-up" },
+    { label: "Endocrine Conditions Treated", value: "10+", icon: "trending-up" },
     { label: "Hospital Affiliations", value: "4+", icon: "building" },
   ],
   achievements: [

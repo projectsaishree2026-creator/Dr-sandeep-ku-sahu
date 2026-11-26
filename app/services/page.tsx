@@ -6,9 +6,10 @@ import CTASection from "@/components/sections/CTASection";
 import ServicesGridInteractive from "@/components/sections/ServicesGridInteractive";
 
 export const metadata: Metadata = {
-  title: "Endocrinology Services in Cuttack | Dr. Sandeep Kumar Sahu",
+  title: { absolute: "Endocrinology Services in Cuttack | Dr. Sandeep Kumar Sahu" },
   description:
     "Comprehensive endocrine services: Diabetes, Thyroid, PCOS, Obesity, Growth Disorders & Metabolic conditions. Expert care by Dr. Sandeep Kumar Sahu in Cuttack.",
+  alternates: { canonical: "/services" },
 };
 
 const iconMap: Record<string, any> = {

@@ -120,8 +120,8 @@ export default function HeroSection() {
               {/* Floating rating badge — minimal, non-card */}
               <div className="hero-floating-badge hero-floating-badge--rating animate-float">
                 <Star size={14} className="text-amber-400 fill-amber-400" />
-                <span className="hero-badge-value">4.9</span>
-                <span className="hero-badge-label">Rating</span>
+                <span className="hero-badge-value">Highly Rated</span>
+                <span className="hero-badge-label">by patients</span>
               </div>
 
               {/* Floating experience badge */}

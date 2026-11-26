@@ -86,7 +86,7 @@ export const blogs = [
   },
   {
     slug: "pcos-everything-you-need-to-know",
-    title: "PCOS: Everything Women Need to Know in 2024",
+    title: "PCOS: Everything Women Need to Know",
     excerpt: "Polycystic ovary syndrome affects 1 in 10 women. Here's a comprehensive guide to understanding, diagnosing, and managing PCOS effectively.",
     category: "PCOS",
     readTime: "10 min read",

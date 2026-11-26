@@ -5,6 +5,8 @@ import Link from "next/link";
 import { ArrowLeft, Share2, Printer, Bookmark, Activity } from "lucide-react";
 import { patientResources } from "@/data/index";
 import CTASection from "@/components/sections/CTASection";
+import JsonLd from "@/components/seo/JsonLd";
+import { breadcrumbSchema } from "@/lib/seo";
 
 // Enables static generation for fast loading
 export function generateStaticParams() {
@@ -13,19 +15,26 @@ export function generateStaticParams() {
   }));
 }
 
+// Next.js 15+ passes route params as a Promise; reading them synchronously
+// leaves `slug` undefined and every resource page 404s.
+type Params = Promise<{ slug: string }>;
+
 // Generate dynamic SEO metadata
-export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
-  const resource = patientResources.find((r) => r.slug === params.slug);
+export async function generateMetadata(props: { params: Params }): Promise<Metadata> {
+  const { slug } = await props.params;
+  const resource = patientResources.find((r) => r.slug === slug);
   if (!resource) return {};
 
   return {
-    title: `${resource.title} | Patient Resource | Dr. Sandeep Kumar Sahu`,
+    title: { absolute: `${resource.title} – Patient Guide | Dr. Sandeep Kumar Sahu` },
     description: resource.description,
+    alternates: { canonical: `/resources/${resource.slug}` },
   };
 }
 
-export default function ResourcePage({ params }: { params: { slug: string } }) {
-  const resource = patientResources.find((r) => r.slug === params.slug);
+export default async function ResourcePage(props: { params: Params }) {
+  const { slug } = await props.params;
+  const resource = patientResources.find((r) => r.slug === slug);
 
   if (!resource) {
     notFound();
@@ -39,6 +48,13 @@ export default function ResourcePage({ params }: { params: { slug: string } }) {
 
   return (
     <>
+      <JsonLd
+        data={breadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "Patient Corner", path: "/patient-corner" },
+          { name: resource.title, path: `/resources/${resource.slug}` },
+        ])}
+      />
       <article className="bg-white selection:bg-primary-100 selection:text-primary-900">
 
         {/* Resource Hero */}

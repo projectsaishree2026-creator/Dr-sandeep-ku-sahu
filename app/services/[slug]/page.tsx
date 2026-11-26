@@ -7,6 +7,8 @@ import {
 } from "lucide-react";
 import { services } from "@/data/services";
 import { doctor } from "@/data/doctor";
+import JsonLd from "@/components/seo/JsonLd";
+import { breadcrumbSchema, medicalPageSchema } from "@/lib/seo";
 
 const iconMap: Record<string, any> = {
   activity: Activity,
@@ -28,25 +30,41 @@ export async function generateMetadata(props: { params: Params }): Promise<Metad
   const service = services.find((s) => s.slug === params.slug);
   if (!service) return { title: "Service Not Found" };
   return {
-    title: `${service.title} Treatment in Cuttack | Dr. Sandeep Kumar Sahu`,
+    title: { absolute: `${service.title} Treatment in Cuttack | Dr. Sandeep Kumar Sahu` },
     description: service.shortDescription,
+    alternates: { canonical: `/services/${service.slug}` },
   };
 }
 
 export default async function ServiceDetailPage(props: { params: Params }) {
   const params = await props.params;
-  
-  // Debug check requested by user
-  console.log(params.slug);
 
   const service = services.find((s) => s.slug === params.slug);
   if (!service) notFound();
 
   const Icon = iconMap[service.icon] || Activity;
   const otherServices = services.filter((s) => s.slug !== params.slug).slice(0, 3);
+  const path = `/services/${service.slug}`;
 
   return (
     <>
+      <JsonLd
+        data={medicalPageSchema({
+          path,
+          title: `${service.title} Treatment in Cuttack`,
+          description: service.shortDescription,
+          condition: service.title,
+          symptoms: service.symptoms,
+          treatments: service.treatments,
+        })}
+      />
+      <JsonLd
+        data={breadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "Services", path: "/services" },
+          { name: service.title, path },
+        ])}
+      />
       {/* Hero */}
       <section className="page-hero">
         <div className="absolute inset-0 hero-bg" />

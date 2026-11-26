@@ -1,6 +1,6 @@
 "use client";
 import { useState } from "react";
-import type { Metadata } from "next";
+import { trackEvent } from "@/lib/analytics";
 import {
   Phone, Mail, MapPin, Clock, Calendar, Send,
   CheckCircle, MessageSquare
@@ -38,6 +38,8 @@ Details: ${form.message || "None"}`;
 
     const waLink = `https://wa.me/917008512773?text=${encodeURIComponent(messagePayload)}`;
     
+    trackEvent("generate_lead", { method: "whatsapp_form", condition: form.condition || "unspecified" });
+
     // Open WhatsApp in a new tab instantly to avoid popup blockers
     window.open(waLink, "_blank");
     
