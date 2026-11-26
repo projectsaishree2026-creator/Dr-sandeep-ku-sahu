@@ -28,7 +28,6 @@ export default function PrivacyPolicyPage() {
             "Appointment requests: when you use the contact form, the details you enter (name, phone, email, condition, preferred time and message) are put into a WhatsApp message that you send from your own device. This website does not store the form on its own servers.",
             "Messages and calls: information you share with us by WhatsApp, phone or email.",
             "Usage data: our website uses Google Analytics, which uses cookies to record pages visited, buttons clicked (such as Call or WhatsApp), device and browser type, and approximate location. This data does not identify you by name.",
-            "Server logs: our hosting provider (Vercel) automatically records technical data such as IP address and browser type for security and reliability.",
           ],
         },
         {
@@ -50,7 +49,7 @@ export default function PrivacyPolicyPage() {
         {
           heading: "Sharing with third parties",
           paragraphs: [
-            "We share information only with service providers needed to run this website and communicate with you — WhatsApp (Meta), Google (Analytics) and Vercel (hosting) — each under their own privacy policies, or where required by law.",
+            "We share information only with service providers needed to run this website and communicate with you — WhatsApp (Meta) and Google (Analytics) — each under their own privacy policies, or where required by law.",
           ],
         },
         {
