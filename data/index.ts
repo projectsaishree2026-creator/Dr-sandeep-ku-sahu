@@ -143,7 +143,7 @@ export const faqs = [
   },
   {
     question: "How do I book an appointment?",
-    answer: "You can book an appointment by calling us at +91 7008512773, visiting SAI SHREE POLYCLINIC at Ring Road, Mangalabag, Cuttack, or filling out the contact form on this website. We offer both in-person consultations and where possible, telehealth consultations.",
+    answer: "You can book an appointment by calling us at +91 7008512773, visiting SAI SHREE POLYCLINIC at Kathagola Rd, near Shreema Hospital, Mangalabag, Cuttack, or filling out the contact form on this website. We offer both in-person consultations and where possible, telehealth consultations.",
     category: "Appointments",
   },
   {

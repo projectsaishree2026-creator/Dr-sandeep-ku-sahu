@@ -26,7 +26,7 @@ export const doctor = {
     "Bone & Calcium Disorders",
   ],
   clinicName: "SAI SHREE POLYCLINIC",
-  address: "Kathagola Rd, near shreema Hospital, Mangalabag, Cuttack, Odisha 753001, Sai Shree Poly Clinic",
+  address: "Kathagola Rd, near Shreema Hospital, Mangalabag, Cuttack, Odisha 753001",
   // Structured copy of `address` for schema.org markup — keep the two in sync.
   addressParts: {
     street: "Kathagola Rd, near Shreema Hospital, Mangalabag",
