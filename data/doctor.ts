@@ -1,12 +1,14 @@
 // data/doctor.ts
 export const doctor = {
   name: "Dr. Sandeep Kumar Sahu",
-  shortName: "Dr. Sadeep Sahu",
+  shortName: "Dr. Sandeep Sahu",
+  // Other spellings patients search for (used in schema.org alternateName).
+  alternateNames: ["Dr. Sandeep Sahu", "Dr. Sandeep K Sahu", "Dr. Sandip Kumar Sahu", "Sandeep Kumar Sahu"],
   title: "Endocrinologist",
   qualifications: "MBBS, MD, DM (Endocrinology)",
   institution: "S.C.B Medical College, Cuttack",
   tagline: "Early diagnosis and preserving quality of life.",
-  bio: "Dr. Sandeep Kumar Sahu is a highly experienced Endocrinologist based in Cuttack, Odisha. With extensive training from S.C.B Medical College and a DM in Endocrinology, he specializes in the comprehensive management of hormonal disorders, diabetes, thyroid conditions, and metabolic diseases.",
+  bio: "Dr. Sandeep Kumar Sahu is a DM-qualified Endocrinologist and diabetes & thyroid specialist in Cuttack, Odisha. Trained at S.C.B Medical College (MBBS, MD, DM Endocrinology), he consults at SAI SHREE POLYCLINIC, Mangalabag, and treats diabetes, thyroid disorders, PCOS/PCOD, obesity and other hormonal and metabolic diseases.",
   fullBio: [
     "Dr. Sandeep Kumar Sahu completed his MBBS and MD from the prestigious S.C.B Medical College, Cuttack — one of Odisha's premier medical institutions. He then pursued his DM (Doctorate of Medicine) in Endocrinology, gaining specialized expertise in the complex field of hormonal and metabolic disorders.",
     "With years of clinical experience, Dr. Sahu has helped thousands of patients in Cuttack and the surrounding regions manage chronic conditions like diabetes, thyroid disorders, PCOS, obesity, and growth abnormalities. His patient-centered approach combines the latest medical advances with compassionate care.",

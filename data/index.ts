@@ -236,3 +236,35 @@ export const patientResources = [
   },
 ];
 
+
+/** Homepage FAQs — answer the questions people actually search for (see Search Console). */
+export const homeFaqs = [
+  {
+    question: "Who is a good endocrinologist in Cuttack?",
+    answer: "Dr. Sandeep Kumar Sahu is a DM-qualified Endocrinologist in Cuttack with 10+ years of experience. He completed his MBBS, MD (Medicine) and DM (Endocrinology) at S.C.B Medical College, Cuttack, and consults at SAI SHREE POLYCLINIC, Kathagola Rd, Mangalabag. He treats diabetes, thyroid disorders, PCOS/PCOD, obesity, growth, adrenal, pituitary and bone/calcium disorders.",
+  },
+  {
+    question: "Where can I find a diabetes doctor in Cuttack?",
+    answer: "Dr. Sandeep Kumar Sahu treats Type 1, Type 2 and gestational diabetes at SAI SHREE POLYCLINIC in Mangalabag, Cuttack. Care includes HbA1c and sugar control, insulin start and adjustment, diabetes diet guidance, CGM setup and screening for eye, kidney, nerve and foot complications. Call +91 7008512773 or WhatsApp to book.",
+  },
+  {
+    question: "Is Dr. Sandeep Kumar Sahu a thyroid specialist?",
+    answer: "Yes. As an endocrinologist, Dr. Sahu diagnoses and treats hypothyroidism, hyperthyroidism, goitre, thyroid nodules, thyroid problems in pregnancy and long-term thyroid cancer follow-up, using thyroid function tests, antibody tests and thyroid ultrasound.",
+  },
+  {
+    question: "Is Dr. Sandeep Kumar Sahu from SCB Medical College?",
+    answer: "Dr. Sahu completed all three of his medical degrees — MBBS, MD (Medicine) and DM (Endocrinology) — at S.C.B Medical College, Cuttack. His private consultation is at SAI SHREE POLYCLINIC in Mangalabag, Cuttack.",
+  },
+  {
+    question: "What is the difference between an endocrinologist and a diabetologist?",
+    answer: "A diabetologist focuses mainly on diabetes. An endocrinologist (DM Endocrinology) is a super-specialist in all hormone-related conditions — diabetes as well as thyroid, PCOS, obesity, growth, adrenal, pituitary and bone disorders — which matters because these conditions often occur together.",
+  },
+  {
+    question: "What are Dr. Sahu's consultation timings?",
+    answer: "Dr. Sahu consults Monday to Saturday, 10:00 AM – 2:00 PM and 5:00 PM – 8:00 PM, at SAI SHREE POLYCLINIC, Kathagola Rd, near Shreema Hospital, Mangalabag, Cuttack, Odisha 753001.",
+  },
+  {
+    question: "How do I book an appointment with Dr. Sandeep Kumar Sahu?",
+    answer: "Call +91 7008512773 or send a WhatsApp message to the same number. Please bring previous reports, prescriptions and recent sugar or thyroid test results to your first visit.",
+  },
+];

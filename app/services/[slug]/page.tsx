@@ -30,8 +30,8 @@ export async function generateMetadata(props: { params: Params }): Promise<Metad
   const service = services.find((s) => s.slug === params.slug);
   if (!service) return { title: "Service Not Found" };
   return {
-    title: { absolute: `${service.title} Treatment in Cuttack | Dr. Sandeep Kumar Sahu` },
-    description: service.shortDescription,
+    title: { absolute: service.seoTitle ?? `${service.title} Treatment in Cuttack | Dr. Sandeep Kumar Sahu` },
+    description: service.seoDescription ?? `${service.shortDescription} Dr. Sandeep Kumar Sahu, DM Endocrinologist, SAI SHREE POLYCLINIC, Cuttack.`,
     alternates: { canonical: `/services/${service.slug}` },
   };
 }
@@ -51,8 +51,8 @@ export default async function ServiceDetailPage(props: { params: Params }) {
       <JsonLd
         data={medicalPageSchema({
           path,
-          title: `${service.title} Treatment in Cuttack`,
-          description: service.shortDescription,
+          title: service.heading ?? `${service.title} Treatment in Cuttack`,
+          description: service.seoDescription ?? service.shortDescription,
           condition: service.title,
           symptoms: service.symptoms,
           treatments: service.treatments,
@@ -85,7 +85,7 @@ export default async function ServiceDetailPage(props: { params: Params }) {
                 <Icon size={30} />
               </div>
               <h1 className="text-4xl sm:text-5xl font-bold text-slate-900 mb-4 font-heading">
-                {service.title}
+                {service.heading ?? service.title}
               </h1>
               <p className="text-slate-600 text-lg leading-relaxed">
                 {service.shortDescription}
@@ -117,6 +117,11 @@ export default async function ServiceDetailPage(props: { params: Params }) {
                 <p className="text-slate-600 leading-relaxed text-lg">
                   {service.fullDescription}
                 </p>
+                {service.localIntro && (
+                  <p className="text-slate-600 leading-relaxed text-lg mt-4">
+                    {service.localIntro}
+                  </p>
+                )}
               </div>
 
               {/* Symptoms */}

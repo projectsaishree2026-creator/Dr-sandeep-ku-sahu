@@ -28,9 +28,9 @@ export default function HeroSection() {
 
             {/* Heading */}
             <h1 className="hero-heading">
-              Expert Care for{" "}
-              <span className="gradient-text">Hormonal</span>{" "}
-              &amp; Metabolic Health
+              Endocrinologist &amp;{" "}
+              <span className="gradient-text">Diabetes Specialist</span>{" "}
+              in Cuttack
             </h1>
 
             {/* Tagline */}
@@ -39,7 +39,7 @@ export default function HeroSection() {
             </p>
 
             <p className="hero-description">
-              <strong className="text-slate-800">{doctor.name}</strong> brings over a decade of specialized endocrinological expertise to patients in Cuttack and across Odisha. From diabetes to thyroid disorders, we provide evidence-based, compassionate care.
+              <strong className="text-slate-800">{doctor.name}</strong> is an SCB-trained DM Endocrinologist with 10+ years of experience — a diabetes doctor and thyroid specialist for patients in Cuttack and across Odisha. Evidence-based, compassionate care for diabetes, thyroid, PCOS and hormonal disorders.
             </p>
 
             {/* Expertise Pills */}
@@ -175,7 +175,7 @@ export default function HeroSection() {
               </div>
               <div>
                 <p className="text-xs text-slate-500 font-medium">Consultation Hours</p>
-                <p className="text-sm font-semibold text-slate-800">Mon–Sat: 10AM–8PM</p>
+                <p className="text-sm font-semibold text-slate-800">Mon–Sat: 10AM–2PM &amp; 5–8PM</p>
               </div>
             </div>
           </div>

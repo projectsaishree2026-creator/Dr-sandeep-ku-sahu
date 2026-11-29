@@ -9,11 +9,11 @@ import { SITE_URL, siteSchema } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: {
-    default: "Dr. Sandeep Kumar Sahu – Endocrinologist in Cuttack | SAI SHREE POLYCLINIC",
+    default: "Dr. Sandeep Kumar Sahu – Endocrinologist & Diabetes Doctor in Cuttack",
     template: "%s | Dr. Sandeep Kumar Sahu – Endocrinologist"
   },
-  description: "Expert Endocrinologist in Cuttack specializing in Diabetes, Thyroid Disorders, PCOS, Obesity & Hormonal conditions. Book an appointment at SAI SHREE POLYCLINIC.",
-  keywords: ["Endocrinologist in Cuttack", "Diabetes specialist Cuttack", "Thyroid doctor Cuttack", "Hormone specialist Odisha", "PCOS treatment Cuttack", "Dr Sadeep Sahu"],
+  description: "DM Endocrinologist, diabetes doctor and thyroid specialist in Cuttack. SCB-trained Dr. Sandeep Kumar Sahu treats diabetes, thyroid, PCOS & obesity at SAI SHREE POLYCLINIC, Mangalabag.",
+  keywords: ["Endocrinologist in Cuttack", "Best diabetes doctor in Cuttack", "Diabetes specialist Cuttack", "Thyroid specialist Cuttack", "Thyroid doctor Cuttack", "Endocrinologist SCB Medical College", "Hormone specialist Odisha", "PCOS treatment Cuttack", "Dr Sandeep Kumar Sahu", "Dr Sandeep Sahu endocrinologist"],
   authors: [{ name: "Dr. Sandeep Kumar Sahu" }],
   creator: "SAI SHREE POLYCLINIC",
   metadataBase: new URL(SITE_URL),
@@ -22,13 +22,13 @@ export const metadata: Metadata = {
     locale: "en_IN",
     url: SITE_URL,
     siteName: "Dr. Sandeep Kumar Sahu",
-    title: "Dr. Sandeep Kumar Sahu – Endocrinologist in Cuttack",
-    description: "Expert care for Diabetes, Thyroid, PCOS & all Hormonal Disorders in Cuttack, Odisha.",
+    title: "Dr. Sandeep Kumar Sahu – Endocrinologist & Diabetes Doctor in Cuttack",
+    description: "DM Endocrinologist (SCB-trained) for diabetes, thyroid, PCOS & hormonal disorders in Mangalabag, Cuttack, Odisha.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Dr. Sandeep Kumar Sahu – Endocrinologist in Cuttack",
-    description: "Expert care for Diabetes, Thyroid, PCOS & all Hormonal Disorders in Cuttack, Odisha.",
+    title: "Dr. Sandeep Kumar Sahu – Endocrinologist & Diabetes Doctor in Cuttack",
+    description: "DM Endocrinologist (SCB-trained) for diabetes, thyroid, PCOS & hormonal disorders in Mangalabag, Cuttack, Odisha.",
   },
   icons: {
     icon: [

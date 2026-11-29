@@ -9,11 +9,20 @@ export interface Service {
   treatments: string[];
   keyFacts: { label: string; value: string }[];
   image?: string;
+  /** SEO overrides — target the exact searches from Search Console. */
+  seoTitle?: string;
+  seoDescription?: string;
+  heading?: string;
+  localIntro?: string;
 }
 
 export const services: Service[] = [
   {
     slug: "diabetes-management",
+    seoTitle: "Best Diabetes Doctor in Cuttack | Diabetes Specialist \u2013 Dr. Sandeep Kumar Sahu",
+    seoDescription: "Looking for a diabetes specialist in Cuttack? DM Endocrinologist Dr. Sandeep Kumar Sahu treats Type 1, Type 2 & gestational diabetes at SAI SHREE POLYCLINIC, Mangalabag.",
+    heading: "Diabetes Doctor & Diabetes Specialist in Cuttack",
+    localIntro: "Dr. Sandeep Kumar Sahu is a DM Endocrinologist and diabetes specialist in Cuttack, trained at S.C.B Medical College. Patients from Cuttack and across Odisha consult him at SAI SHREE POLYCLINIC, Mangalabag, for long-term sugar control: HbA1c targets, choosing the right tablets, starting or adjusting insulin, diet guidance, continuous glucose monitoring, and regular screening for eye, kidney, nerve, heart and foot complications. Because he is an endocrinologist rather than only a diabetologist, related problems such as thyroid disease, PCOS, obesity and cholesterol are managed in the same consultation.",
     title: "Diabetes Management",
     shortDescription: "Comprehensive care for Type 1, Type 2 & gestational diabetes with personalized treatment plans.",
     fullDescription: "Diabetes is one of the most prevalent chronic conditions affecting millions globally. Dr. Sahu provides comprehensive diabetes care — from initial diagnosis through advanced glycemic management, complication screening, and lifestyle counseling. Whether you have Type 1, Type 2, or gestational diabetes, we create personalized treatment plans tailored to your unique needs.",
@@ -30,6 +39,10 @@ export const services: Service[] = [
   },
   {
     slug: "thyroid-disorders",
+    seoTitle: "Thyroid Specialist & Thyroid Doctor in Cuttack | Dr. Sandeep Kumar Sahu",
+    seoDescription: "Thyroid specialist in Cuttack for hypothyroidism, hyperthyroidism, goitre & thyroid nodules. DM Endocrinologist Dr. Sandeep Kumar Sahu, SAI SHREE POLYCLINIC, Mangalabag.",
+    heading: "Thyroid Specialist & Thyroid Doctor in Cuttack",
+    localIntro: "Dr. Sandeep Kumar Sahu is an SCB-trained DM Endocrinologist who treats thyroid disorders in Cuttack at SAI SHREE POLYCLINIC, Mangalabag. He manages hypothyroidism and hyperthyroidism, Hashimoto's and Graves' disease, goitre and thyroid nodules, thyroid problems during pregnancy, and long-term follow-up after thyroid cancer treatment \u2014 with thyroid function and antibody tests, thyroid ultrasound and careful dose adjustment over time.",
     title: "Thyroid Disorders",
     shortDescription: "Expert diagnosis and management of hypothyroidism, hyperthyroidism, goiter, and thyroid nodules.",
     fullDescription: "The thyroid gland plays a critical role in regulating your body's metabolism, energy, and overall well-being. Dr. Sahu specializes in the full spectrum of thyroid disorders, providing accurate diagnosis through advanced thyroid function testing, ultrasound, and when necessary, thyroid biopsies.",
@@ -46,6 +59,8 @@ export const services: Service[] = [
   },
   {
     slug: "pcod-pcos",
+    seoTitle: "PCOS / PCOD Treatment in Cuttack | Endocrinologist Dr. Sandeep Kumar Sahu",
+    heading: "PCOS / PCOD Treatment in Cuttack",
     title: "PCOS / PCOD",
     shortDescription: "Specialized hormonal therapy for polycystic ovarian syndrome, menstrual irregularities, and fertility support.",
     fullDescription: "Polycystic Ovary Syndrome (PCOS) is a common hormonal disorder affecting women of reproductive age. It can cause irregular periods, excess androgens, and polycystic ovaries. Dr. Sahu's approach addresses the underlying hormonal imbalances and metabolic dysfunction that drive PCOS.",
@@ -62,6 +77,8 @@ export const services: Service[] = [
   },
   {
     slug: "obesity-management",
+    seoTitle: "Obesity & Weight Management Doctor in Cuttack | Dr. Sandeep Kumar Sahu",
+    heading: "Obesity & Medical Weight Management in Cuttack",
     title: "Obesity Management",
     shortDescription: "Medical weight management combining nutrition, medications, and behavioral strategies for lasting results.",
     fullDescription: "Obesity is not a lifestyle choice — it is a complex metabolic condition with genetic, hormonal, and environmental components. Dr. Sahu provides evidence-based medical management of obesity, addressing the root hormonal causes and developing sustainable weight management strategies.",
@@ -78,6 +95,8 @@ export const services: Service[] = [
   },
   {
     slug: "growth-disorders",
+    seoTitle: "Growth & Height Disorder Specialist in Cuttack | Dr. Sandeep Kumar Sahu",
+    heading: "Growth Disorder Treatment in Cuttack",
     title: "Growth Disorders",
     shortDescription: "Pediatric and adult growth hormone evaluation, deficiency treatment, and height optimization.",
     fullDescription: "Growth disorders in children and adolescents require specialized endocrinological evaluation. Dr. Sahu assesses growth hormone deficiency, short stature, delayed puberty, and other growth abnormalities with precision testing and compassionate care.",
@@ -94,6 +113,8 @@ export const services: Service[] = [
   },
   {
     slug: "metabolism-disorders",
+    seoTitle: "Metabolic, Adrenal & Pituitary Disorder Treatment in Cuttack | Dr. Sandeep Kumar Sahu",
+    heading: "Metabolic, Adrenal & Pituitary Disorders in Cuttack",
     title: "Metabolism Disorders",
     shortDescription: "Diagnosis and treatment of lipid disorders, metabolic syndrome, adrenal issues, and pituitary conditions.",
     fullDescription: "The endocrine system regulates virtually every metabolic process in the body. Dr. Sahu manages a wide range of metabolic disorders including dyslipidemia, metabolic syndrome, adrenal disorders, pituitary tumors, and calcium metabolism abnormalities.",
